@@ -1,0 +1,12 @@
+{
+  "name": "fyrefit",
+  "version": "1.0.0",
+  "description": "FyreFit - browser-based fitness tracker web app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["fitness","tracker","web"],
+  "author": ""
+}
